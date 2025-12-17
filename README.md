@@ -106,7 +106,7 @@ Berdasarkan hasil analisis, rekomendasi yang diberikan antara lain:
 ## 🎥 Dokumentasi Video
 
 🔗 *Link Video Presentasi:*
-(**isi dengan link video kamu**)
+(**https://drive.google.com/file/d/1fnfZLRgS7Ti1jy_WQ2GYAGJa_Akzz5Do/view?usp=sharing**)
 
 ---
 
